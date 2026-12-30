@@ -1,0 +1,263 @@
+msgid "home_title"
+msgstr "Crossly Shop"
+
+msgid "home_quiet"
+msgstr "Nothing new"
+
+msgid "home_orders_label"
+msgstr "Orders on the way"
+
+msgid "home_offers_label"
+msgstr "Offers waiting on you"
+
+msgid "home_price_drops_label"
+msgstr "Price drops"
+
+msgid "home_unread_label"
+msgstr "Unread messages"
+
+msgid "orders_title"
+msgstr "Orders"
+
+msgid "orders_empty"
+msgstr "No orders on the way."
+
+msgid "order_title"
+msgstr "Order"
+
+msgid "order_untitled"
+msgstr "Order"
+
+msgid "order_status_arrives"
+msgstr "{stage}, arrives {day}"
+
+msgid "stage_processing"
+msgstr "Getting ready"
+
+msgid "stage_shipped"
+msgstr "Shipped"
+
+msgid "stage_in_transit"
+msgstr "On its way"
+
+msgid "stage_out_for_delivery"
+msgstr "Out for delivery"
+
+msgid "stage_delivered"
+msgstr "Delivered"
+
+msgid "stage_problem"
+msgstr "Delivery problem"
+
+msgid "day_today"
+msgstr "today"
+
+msgid "day_tomorrow"
+msgstr "tomorrow"
+
+msgid "day_yesterday"
+msgstr "yesterday"
+
+msgid "detail_status"
+msgstr "Status"
+
+msgid "detail_arrives"
+msgstr "Arrives"
+
+msgid "detail_carrier"
+msgstr "Carrier"
+
+msgid "detail_latest"
+msgstr "Latest"
+
+msgid "detail_shipped"
+msgstr "Shipped"
+
+msgid "detail_delivered"
+msgstr "Delivered"
+
+msgid "detail_order_number"
+msgstr "Order number"
+
+msgid "detail_missing"
+msgstr "This order is no longer in the list."
+
+msgid "offers_title"
+msgstr "Offers"
+
+msgid "offers_empty"
+msgstr "No offers are waiting on you."
+
+msgid "offers_where"
+msgstr "Answer and pay in Crossly Shop on your phone."
+
+msgid "offer_untitled"
+msgstr "Offer"
+
+msgid "offer_awaiting_you"
+msgstr "Waiting for your answer"
+
+msgid "offer_to_pay"
+msgstr "Accepted, waiting for payment"
+
+msgid "offer_answer_by"
+msgstr "Answer by {time}"
+
+msgid "offer_pay_by"
+msgstr "Pay by {time}"
+
+msgid "offer_listed_at"
+msgstr "Listed at {amount}"
+
+msgid "offer_items"
+msgstr "{n} items"
+
+msgid "drops_title"
+msgstr "Price drops"
+
+msgid "drops_empty"
+msgstr "No price drops on your watchlist or wishlists."
+
+msgid "drop_untitled"
+msgstr "Untitled"
+
+msgid "drop_was"
+msgstr "Was {amount}"
+
+msgid "drop_watchlist"
+msgstr "Watchlist"
+
+msgid "drop_wishlist"
+msgstr "Wishlist"
+
+msgid "list_more"
+msgstr "Showing {shown} of {total}. See the rest in Crossly Shop on your phone."
+
+msgid "section_forbidden"
+msgstr "This token isn't allowed to read that."
+
+msgid "action_refresh"
+msgstr "Refresh"
+
+msgid "action_retry"
+msgstr "Try again"
+
+msgid "loading"
+msgstr "Loading"
+
+msgid "updated"
+msgstr "Updated {time}"
+
+msgid "mon_jan"
+msgstr "Jan"
+
+msgid "mon_feb"
+msgstr "Feb"
+
+msgid "mon_mar"
+msgstr "Mar"
+
+msgid "mon_apr"
+msgstr "Apr"
+
+msgid "mon_may"
+msgstr "May"
+
+msgid "mon_jun"
+msgstr "Jun"
+
+msgid "mon_jul"
+msgstr "Jul"
+
+msgid "mon_aug"
+msgstr "Aug"
+
+msgid "mon_sep"
+msgstr "Sep"
+
+msgid "mon_oct"
+msgstr "Oct"
+
+msgid "mon_nov"
+msgstr "Nov"
+
+msgid "mon_dec"
+msgstr "Dec"
+
+msgid "time_am"
+msgstr "AM"
+
+msgid "time_pm"
+msgstr "PM"
+
+msgid "error_phone"
+msgstr "Can't reach your phone. Keep it nearby with Bluetooth on and the Zepp app running."
+
+msgid "error_network"
+msgstr "Can't reach Crossly. Check your phone's internet connection."
+
+msgid "error_rate"
+msgstr "Crossly is limiting requests. Try again in {min} min."
+
+msgid "error_forbidden"
+msgstr "This token isn't allowed to read that. Create a token with the four read permissions."
+
+msgid "error_server"
+msgstr "Crossly couldn't load this right now."
+
+msgid "error_unread"
+msgstr "Crossly sent an answer this watch could not read."
+
+msgid "error_need"
+msgstr "Missing permission: {scope}."
+
+msgid "stale_updating"
+msgstr "Updating"
+
+msgid "stale_phone"
+msgstr "Can't reach your phone."
+
+msgid "stale_network"
+msgstr "Can't reach Crossly. Check your phone's internet connection."
+
+msgid "stale_rate"
+msgstr "Crossly is limiting requests. Try again in {min} min."
+
+msgid "stale_forbidden"
+msgstr "This token isn't allowed to read that."
+
+msgid "stale_server"
+msgstr "Crossly couldn't load this right now."
+
+msgid "stale_unread"
+msgstr "Crossly sent an answer this watch could not read."
+
+msgid "stale_since"
+msgstr "Not updated since {time}"
+
+msgid "partial_scope"
+msgstr "Some numbers are hidden: the token is missing a read permission."
+
+msgid "connect_title"
+msgstr "Not connected"
+
+msgid "connect_step_1"
+msgstr "1. On crossly.net, open Settings, API & developers, Personal Access Tokens and create a token for Crossly Shop."
+
+msgid "connect_step_2"
+msgstr "2. In the Zepp app on your phone, open your watch's app settings and pick Crossly Shop."
+
+msgid "connect_step_3"
+msgstr "3. Paste the token there."
+
+msgid "connect_scopes"
+msgstr "Read permissions needed: your orders, your offers, your wishlists, your profile."
+
+msgid "connect_check"
+msgstr "Check again"
+
+msgid "connect_checking"
+msgstr "Checking"
+
+msgid "connect_still"
+msgstr "Still not connected. Paste a token in the Zepp app first."

@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-12-30T18:04:11.482Z",
+  "refreshAfterSeconds": 900,
+  "headline": {
+    "kind": "order_on_the_way",
+    "text": "On its way: Le Creuset Dutch oven 5.5 qt, flame",
+    "title": "Le Creuset Dutch oven 5.5 qt, flame",
+    "count": 1,
+    "ref": "0e4d9b13-77aa-4f0e-b0f1-6f0a1c2d3e4f"
+  },
+  "orders": {
+    "count": 2,
+    "items": []
+  },
+  "offers": null,
+  "priceDrops": null,
+  "unreadMessages": null
+}

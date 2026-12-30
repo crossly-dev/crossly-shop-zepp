@@ -1,0 +1,6 @@
+{
+  "error": "Too Many Requests",
+  "message": "Rate limit exceeded, retry in 12 seconds",
+  "retryAfter": 12,
+  "correlationId": "req-8f2c1d"
+}

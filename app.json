@@ -1,0 +1,65 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1099878,
+    "appName": "Crossly Shop",
+    "appType": "app",
+    "version": {
+      "code": 1,
+      "name": "0.1.0"
+    },
+    "icon": "icon.png",
+    "vender": "Crossly",
+    "description": "Crossly Shop for shoppers: orders on the way, offers waiting on you, price drops and unread messages at a glance."
+  },
+  "permissions": [
+    "data:os.device.info",
+    "device:os.local_storage"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0",
+      "target": "3.0",
+      "minVersion": "3.0"
+    }
+  },
+  "debug": false,
+  "targets": {
+    "common": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/today/index",
+            "page/orders/index",
+            "page/order/index",
+            "page/offers/index",
+            "page/drops/index",
+            "page/connect/index"
+          ]
+        },
+        "app-side": {
+          "path": "app-side/index"
+        },
+        "setting": {
+          "path": "setting/index"
+        }
+      },
+      "platforms": [
+        {
+          "st": "r",
+          "dw": 480
+        },
+        {
+          "st": "s",
+          "dw": 390
+        }
+      ]
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Crossly Shop"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

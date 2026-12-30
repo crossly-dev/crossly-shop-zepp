@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-30T18:04:11.482Z",
+  "refreshAfterSeconds": 900,
+  "headline": {
+    "kind": "none",
+    "text": "Nothing new",
+    "title": null,
+    "count": 0,
+    "ref": null
+  },
+  "orders": {
+    "count": 0,
+    "items": []
+  },
+  "offers": {
+    "awaitingYou": 0,
+    "toPay": 0,
+    "items": []
+  },
+  "priceDrops": {
+    "count": 0,
+    "items": []
+  },
+  "unreadMessages": 0
+}

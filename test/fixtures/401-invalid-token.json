@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "invalid_token",
+    "message": "Token is invalid, expired, or revoked."
+  }
+}

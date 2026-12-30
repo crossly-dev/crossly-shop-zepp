@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-12-30T18:04:11.482Z",
+  "refreshAfterSeconds": 900,
+  "headline": {
+    "kind": "order_out_for_delivery",
+    "text": "Out for delivery: Nike Dunk Low Panda, men's 10.5",
+    "title": "Nike Dunk Low Panda, men's 10.5",
+    "count": 1,
+    "ref": "5b0c7a52-3d1e-4c58-9a44-0f6f2f7f1a10"
+  },
+  "orders": {
+    "count": 4,
+    "items": [
+      {
+        "id": "5b0c7a52-3d1e-4c58-9a44-0f6f2f7f1a10",
+        "reference": "112-4567890-1234567",
+        "title": "Nike Dunk Low Panda, men's 10.5",
+        "stage": "out_for_delivery",
+        "carrier": "UPS",
+        "eta": "2026-12-30",
+        "lastEvent": "Out for delivery",
+        "shippedAt": "2026-12-27T15:12:00.000Z",
+        "deliveredAt": null
+      },
+      {
+        "id": "0e4d9b13-77aa-4f0e-b0f1-6f0a1c2d3e4f",
+        "reference": "112-9988776-5544332",
+        "title": "Le Creuset Dutch oven 5.5 qt, flame",
+        "stage": "in_transit",
+        "carrier": "USPS",
+        "eta": "2027-01-02",
+        "lastEvent": "Arrived at USPS regional facility",
+        "shippedAt": "2026-12-28T20:40:00.000Z",
+        "deliveredAt": null
+      },
+      {
+        "id": "9a1f6c20-1b2c-4d3e-8f90-a1b2c3d4e5f6",
+        "reference": "112-1029384-7565748",
+        "title": "Vintage Pyrex mixing bowl set",
+        "stage": "delivered",
+        "carrier": "FedEx",
+        "eta": "2026-12-29",
+        "lastEvent": "Delivered, front door",
+        "shippedAt": "2026-12-26T14:02:00.000Z",
+        "deliveredAt": "2026-12-29T17:31:00.000Z"
+      }
+    ]
+  },
+  "offers": {
+    "awaitingYou": 1,
+    "toPay": 1,
+    "items": [
+      {
+        "id": "c2f0a8d4-6b5e-4a39-9c1d-7e8f9a0b1c2d",
+        "kind": "to_pay",
+        "title": "Patagonia Better Sweater, medium",
+        "itemCount": 1,
+        "amountCents": 5200,
+        "listedCents": 6800,
+        "currency": "USD",
+        "expiresAt": "2026-12-31T03:15:00.000Z"
+      },
+      {
+        "id": "7d6c5b4a-3f2e-4d1c-8b0a-9f8e7d6c5b4a",
+        "kind": "awaiting_you",
+        "title": "Levi's 501 jeans, 32x32",
+        "itemCount": 2,
+        "amountCents": 6400,
+        "listedCents": 8000,
+        "currency": "USD",
+        "expiresAt": "2026-12-31T16:00:00.000Z"
+      }
+    ]
+  },
+  "priceDrops": {
+    "count": 3,
+    "items": [
+      {
+        "slug": "herman-miller-aeron-size-b-8842",
+        "title": "Herman Miller Aeron, size B",
+        "source": "watchlist",
+        "listName": null,
+        "wasCents": 54000,
+        "nowCents": 46500,
+        "dropCents": 7500,
+        "currency": "USD"
+      },
+      {
+        "slug": "kitchenaid-artisan-mixer-5qt-1203",
+        "title": "KitchenAid Artisan mixer, 5 qt",
+        "source": "wishlist",
+        "listName": "New kitchen",
+        "wasCents": 27900,
+        "nowCents": 24900,
+        "dropCents": 3000,
+        "currency": "USD"
+      }
+    ]
+  },
+  "unreadMessages": 2
+}

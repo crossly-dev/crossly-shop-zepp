@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "missing_authorization",
+    "message": "Bearer token required."
+  }
+}

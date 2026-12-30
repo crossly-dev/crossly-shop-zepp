@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "unauthorized",
+    "message": "This watch is not connected. Open Crossly Shop on your phone to connect it."
+  },
+  "correlationId": "req-8f2c1d"
+}

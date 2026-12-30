@@ -1,0 +1,8 @@
+{
+  "error": {
+    "code": "insufficient_scope",
+    "message": "This token is missing a required scope.",
+    "required": "buyer:orders:read",
+    "have": []
+  }
+}
