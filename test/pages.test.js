@@ -374,10 +374,12 @@ test('Orders: opened within two minutes of the last answer, it draws from it and
 test('Orders: an older saved answer is shown at once and refreshed', async () => {
   reset()
   saved(replyOf('empty', NOW - 300))
-  answer(replyOf('busy'))
+  let release
+  zepp().request = () => new Promise((resolve) => (release = resolve))
   await open('orders')
   assert.deepEqual(texts(), ['Orders', 'No orders on the way.', 'Updating'])
   assert.equal(zepp().requests.length, 1)
+  release(replyOf('busy'))
   await settle()
   assert.ok(texts().includes('Out for delivery, arrives today'))
 })

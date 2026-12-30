@@ -12,10 +12,11 @@ Four ways to test this app, from fastest to most real. The first two run on ever
 ## What has been proven so far
 
 - **Proven in CI:**
-  - TEST_COUNT unit tests pass, every file parses, and the icons match the brand mark.
-  - `zeus build` (Zeus CLI 1.10.3) produces the `.zab` package without a Zepp login, with a device package for
-    every round and square screen size Zepp builds for. Each one contains the watch app, the six pages, the side
-    service and the settings page.
+  - 220 unit tests pass, every file parses, and the icons match the brand mark.
+  - `zeus build` (Zeus CLI 1.10.3) produces the `.zab` package (about 1.6 MB) without a Zepp login. It holds 12
+    device packages: round 360, 416, 454, 466 and 480 px, square 320 x 380, 390 x 450 and 432 x 514 px, across the
+    three chip families Zepp builds for. Each one contains the watch app, the six pages, the side service and the
+    settings page.
   - The built settings page and the built side service (with the real ZML library inside) run in a bare
     JavaScript context: pasting a token stores it and masks it, the pending connection test runs, a watch request
     is answered from one `GET https://crossly.net/api/v1/buyer/glance?orders=10&limit=5` with the Bearer token,
