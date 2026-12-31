@@ -1,7 +1,7 @@
 // Price drops: saved items that cost less now than when they were saved, biggest saving first. Each row carries
 // its own currency. Read-only.
 
-import { BasePage } from '@zeppos/zml/base-page'
+import { BasePage } from '../../lib/vendor/zml-page.js'
 
 import { dropName, dropPlace, dropPrice, showingLine } from '../../lib/format.js'
 import { dataPage, drawForbidden, drawNotes } from '../ui/data-page.js'

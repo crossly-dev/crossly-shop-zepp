@@ -1,7 +1,7 @@
 // Orders: the orders on the way, most pressing first, as Crossly ordered them. Each row opens its detail screen.
 // Read-only.
 
-import { BasePage } from '@zeppos/zml/base-page'
+import { BasePage } from '../../lib/vendor/zml-page.js'
 
 import { ellipsize, orderLine, orderName, showingLine } from '../../lib/format.js'
 import { dataPage, drawForbidden, drawNotes } from '../ui/data-page.js'

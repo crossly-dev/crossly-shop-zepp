@@ -1,7 +1,7 @@
 // Offers: the offers where the next move is the buyer's, the one that runs out soonest first. Read-only: the watch
 // cannot answer or pay, it says where to.
 
-import { BasePage } from '@zeppos/zml/base-page'
+import { BasePage } from '../../lib/vendor/zml-page.js'
 
 import { offerDeadline, offerName, offerPrice, offerState, showingLine } from '../../lib/format.js'
 import { offersWaiting } from '../../lib/glance.js'

@@ -255,6 +255,14 @@ target, `st: "r"` and `st: "s"`, `px()` scaling) and ZML's standard entries star
 app calls exists there, and going lower would add three watches at the price of per-device targets. See
 [crossly-zepp TESTING.md](https://github.com/crossly-dev/crossly-zepp/blob/main/TESTING.md#why-api-level-30).
 
+## The watch's JavaScript level
+
+The watch code is kept at ES2018. ZML's watch-side files are newer than that, so `scripts/prepare-zml.mjs` (run by
+`npm install`, and checked before every CI and release build) writes lowered copies to `lib/vendor/`, and
+`app.js` and the pages import those. `node scripts/check-device-syntax.mjs` parses every watch-side source with
+an ES2018 parser and fails on anything newer, on an import it cannot follow, or on watch-side `.js` in the built
+package (the package holds the watch code as bytecode, which cannot be parsed back).
+
 ## Demo build (sample data, for screenshots)
 
 A demo build draws sample data instead of asking the phone: no token, no side service, no network. It exists so

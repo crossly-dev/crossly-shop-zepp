@@ -1,7 +1,7 @@
 // Today: the one line that matters most, then orders on the way, offers waiting on you, price drops and unread
 // messages. Read-only.
 
-import { BasePage } from '@zeppos/zml/base-page'
+import { BasePage } from '../../lib/vendor/zml-page.js'
 
 import { formatCount, headlineText } from '../../lib/format.js'
 import { missingSections, offersWaiting } from '../../lib/glance.js'

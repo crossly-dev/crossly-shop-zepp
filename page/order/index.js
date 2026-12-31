@@ -2,7 +2,7 @@
 // It shows a stage, an arrival day, a carrier name, the carrier's latest line, two times and the order number.
 // The answer carries no address, no name and no tracking number, so none can appear here.
 
-import { BasePage } from '@zeppos/zml/base-page'
+import { BasePage } from '../../lib/vendor/zml-page.js'
 
 import { orderFacts, orderName } from '../../lib/format.js'
 import { unpackGlance } from '../../lib/glance.js'
