@@ -1,6 +1,6 @@
 {
   "name": "crossly-shop-zepp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "description": "Crossly Shop for Amazfit watches (Zepp OS): orders on the way, offers waiting on you, price drops and unread messages at a glance.",
   "type": "module",
