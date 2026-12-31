@@ -23,9 +23,8 @@ appId, its own package.
    **Crossly** under Account Center, Account Information, Nickname. The same account as for the seller app.
 2. **Create the app** in the console: Create App, name **Crossly Shop**, Submit. The console assigns an
    **appId**.
-3. **Put that appId into `app.json`** (`app.appId`), replacing the placeholder `1099878`. The package is rejected
-   if its appId differs from the one in the console. `test/project.test.js` pins the placeholder: change the
-   number there in the same commit. Commit, tag a release (`v0.1.0` or newer) and take the `.zab` from the
+3. **Put that appId into `app.json`** (`app.appId`). Done 2026-12-30: the console assigned `1145494`, and
+   `test/project.test.js` pins it. The package is rejected if its appId differs from the one in the console. Commit, tag a release (`v0.1.0` or newer) and take the `.zab` from the
    GitHub release.
 4. **Take the screenshots** (see Assets) from the watch through the Zepp app's developer mode, or from the
    simulator's screenshot button.

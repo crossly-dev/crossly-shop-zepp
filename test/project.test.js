@@ -48,8 +48,8 @@ test('app.json is a v3 config for API level 3.0 with round and square screens', 
 })
 
 test('the app id is its own: never the id of the seller app, Crossly for Amazfit', () => {
-  assert.notEqual(app.app.appId, 1099877)
-  assert.equal(app.app.appId, 1099878)
+  assert.notEqual(app.app.appId, 1145493)
+  assert.equal(app.app.appId, 1145494)
   assert.equal(pkg.name, 'crossly-shop-zepp')
 })
 
