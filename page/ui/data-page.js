@@ -7,6 +7,7 @@
 // that answer is under two minutes old (as long as Crossly itself reuses one) draws from it and asks for nothing.
 
 import { METHODS, REQUEST_TIMEOUT } from '../../lib/constants.js'
+import { DEMO, demoReply } from '../../lib/demo.js'
 import { fill, formatInstant } from '../../lib/format.js'
 import { unpackGlance } from '../../lib/glance.js'
 import { MODE, isFresh, resolveView, retryMinutes } from '../../lib/view.js'
@@ -85,7 +86,10 @@ export function dataPage(spec) {
 
       let request
       try {
-        request = this.request({ method: METHODS.glance }, { timeout: REQUEST_TIMEOUT })
+        // A demo build (scripts/demo.mjs) answers with sample data here and never asks the phone.
+        request = DEMO
+          ? Promise.resolve(demoReply(METHODS.glance, nowSeconds()))
+          : this.request({ method: METHODS.glance }, { timeout: REQUEST_TIMEOUT })
       } catch (e) {
         request = Promise.reject(e)
       }

@@ -130,7 +130,7 @@ test('the fixtures are the contract\'s examples', () => {
 test('the watch strings cover every key the code uses', () => {
   const entries = readPo('page/i18n/en-US.po')
   const used = new Set()
-  const sources = [...sourceFiles('page'), ...sourceFiles('lib')].filter((file) => !file.startsWith('lib/settings-view'))
+  const sources = [...sourceFiles('page'), ...sourceFiles('lib')].filter((file) => !file.startsWith('lib/settings-view') && file !== 'lib/demo.on.js')
   const pattern = /'((?:home|orders|order|offers|offer|drops|drop|detail|stage|day|list|section|action|loading|updated|mon|time|error|stale|partial|connect)(?:_[a-z0-9]+)*)'/g
   for (const file of sources) {
     const text = read(file)
